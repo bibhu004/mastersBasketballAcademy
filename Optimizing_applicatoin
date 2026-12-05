@@ -1,0 +1,34 @@
+Phase 0 — Stabilization
+[ ] Create a clean working branch and baseline
+[ ] Verify critical application flows
+[ ] Separate configuration and protect secrets
+
+Phase 1 — API and observability
+[ ] Add Swagger / OpenAPI
+[ ] Add structured logging and log levels
+[ ] Configure Actuator health and metrics
+[ ] Standardize exception handling and validation
+
+Phase 2 — Testing
+[ ] Add JUnit 5 and Mockito tests
+[ ] Add API and database integration tests
+[ ] Generate JaCoCo coverage reports
+[ ] Test security and payment edge cases
+
+Phase 3 — Architecture
+[ ] Define business module boundaries
+[ ] Separate API, business logic, and persistence
+[ ] Add versioned database migrations
+[ ] Review transactions, indexes, and query performance
+
+Phase 4 — Production readiness
+[ ] Review security and payment flows
+[ ] Add CI build and test checks
+[ ] Document deployment, backup, and restore
+[ ] Measure performance and reliability
+
+Phase 5 — AI coach
+[ ] Define a personalized coaching use case
+[ ] Build a curated coaching knowledge base
+[ ] Implement and evaluate RAG
+[ ] Add authorization, monitoring, and cost controls
